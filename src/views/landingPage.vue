@@ -1,10 +1,12 @@
 <script setup>
 import Header from '../components/Header.vue';
+import Content from '../components/Content.vue';
 import FeedbackForm from '../components/FeedbackForm.vue';
 </script>
 <template>
   <div class="feedback-container">
     <Header />
+    <Content />
     <FeedbackForm />
   </div>
 </template>
