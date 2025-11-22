@@ -15,12 +15,12 @@
 
     <!-- 头部标题 -->
     <div class="section-header">
-      <div class="decorative-line line-left"></div>
+      <div class="decorative-line"></div>
       <h2 class="title">
         Enter your email to get early access to <br />
         our beta testing when we launch!
       </h2>
-      <div class="decorative-line line-right"></div>
+      <div class="decorative-line"></div>
     </div>
 
     <form @submit.prevent="handleSubmit" class="feedback-form">
@@ -211,32 +211,27 @@ onUnmounted(() => {
 }
 
 .section-header {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 40px;
-  text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 60px;
+    gap: 30px;
+    text-align: center;
 
-  .title {
-    font-family: 'Martel', serif;
-    font-weight: 700;
-    font-size: 40px; /* Adjusted for responsiveness, Figma is 52px */
-    line-height: 1.3;
-    color: #000;
-    margin: 0 20px;
-    letter-spacing: 0.05em;
-  }
+    .title {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #000;
+      margin: 0;
+    }
 
-  .decorative-line {
-    height: 3px;
-    width: 60px;
-    background-color: #B4EA7E; /* Green line */
-    
-    &.line-right {
-      background-color: #B4EA7E; /* Grey line */
+    .decorative-line {
+      height: 3px;
+      width: 80px;
+      background-color: #B4EA7E;
     }
   }
-}
 
 .feedback-form {
   max-width: 800px; /* Restrict width for better look */
@@ -356,7 +351,7 @@ onUnmounted(() => {
     box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
 
     &:hover {
-      opacity: 0.9;
+      opacity: 0.75;
       transform: translateY(-2px);
     }
 

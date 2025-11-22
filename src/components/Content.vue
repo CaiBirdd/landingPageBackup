@@ -123,29 +123,6 @@
   font-family: 'Martel', serif;
 }
 
-.section-header {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 60px;
-  gap: 30px;
-  text-align: center;
-
-  .title {
-    font-size: 36px;
-    font-weight: 700;
-    line-height: 1.5;
-    color: #000;
-    margin: 0;
-  }
-
-  .decorative-line {
-    height: 3px;
-    width: 80px;
-    background-color: #B4EA7E;
-  }
-}
-
 /* Struggles Section */
 .struggles-container {
   background-color: #fff;
@@ -155,6 +132,29 @@
   box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.06);
   border: 1px solid rgba(0, 0, 0, 0.05);
 
+  .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 60px;
+    gap: 30px;
+    text-align: center;
+
+    .title {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #000;
+      margin: 0;
+    }
+
+    .decorative-line {
+      height: 3px;
+      width: 80px;
+      background-color: #B4EA7E;
+    }
+  }
+
   .struggles-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -162,28 +162,28 @@
     row-gap: 40px;
     max-width: 1000px;
     margin: 0 auto;
-  }
 
-  .struggle-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 15px;
+    .struggle-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
 
-    .dot {
-      width: 12px;
-      height: 12px;
-      background-color: #B4EA7E;
-      border-radius: 50%;
-      margin-top: 8px;
-      flex-shrink: 0;
-    }
+      .dot {
+        width: 12px;
+        height: 12px;
+        background-color: #B4EA7E;
+        border-radius: 50%;
+        margin-top: 8px;
+        flex-shrink: 0;
+      }
 
-    p {
-      font-size: 21px;
-      font-weight: 300;
-      color: #000;
-      margin: 0;
-      line-height: 1.5;
+      p {
+        font-size: 21px;
+        font-weight: 300;
+        color: #000;
+        margin: 0;
+        line-height: 1.5;
+      }
     }
   }
 }
@@ -238,55 +238,74 @@
   position: relative;
   z-index: 1;
 
-  .section-header,
-  .features-grid {
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 60px;
+    gap: 30px;
+    text-align: center;
     position: relative;
     z-index: 2;
-  }
 
+    .title {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #000;
+      margin: 0;
+    }
+
+    .decorative-line {
+      height: 3px;
+      width: 80px;
+      background-color: #B4EA7E;
+    }
+  }
 
   .features-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 40px;
-  }
+    position: relative;
+    z-index: 2;
 
-  .feature-card {
-    background: #FFFFFF;
-    border: 1.5px solid #D4D4D4;
-    box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.25);
-    border-radius: 36px;
-    padding: 30px;
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    transition: transform 0.2s ease;
+    .feature-card {
+      background: #FFFFFF;
+      border: 1.5px solid #D4D4D4;
+      box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.25);
+      border-radius: 36px;
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+  
+      .image-wrapper {
+        flex-shrink: 0;
+        width: 190px;
+        height: 190px;
+        border-radius: 20px;
+        overflow: hidden;
 
-
-    .image-wrapper {
-      flex-shrink: 0;
-      width: 190px;
-      height: 190px;
-      border-radius: 20px;
-      overflow: hidden;
-
-      img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
       }
-    }
 
-    .description {
-      font-size: 18px;
-      font-weight: 300;
-      line-height: 1.5;
-      color: #000;
-      margin: 0;
+      .description {
+        font-size: 18px;
+        font-weight: 300;
+        line-height: 1.5;
+        color: #000;
+        margin: 0;
 
-      .highlight {
-        color: #6B9D4A;
-        font-weight: 700;
+        .highlight {
+          color: #6B9D4A;
+          font-weight: 700;
+        }
       }
     }
   }
