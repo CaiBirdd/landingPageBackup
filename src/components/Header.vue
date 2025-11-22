@@ -88,7 +88,8 @@
     }
   }
 
-  p {
+  .subtitle {
+    margin-top: 70px;
     font-family: Martel;
     color: #000;
     font-size: 20px;
